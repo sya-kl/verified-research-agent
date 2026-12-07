@@ -1,0 +1,22 @@
+[
+  {"id":"cgi","expected":"cgi"},
+  {"id":"telnetlib","expected":"telnetlib"},
+  {"id":"lib2to3","expected":"lib2to3"},
+  {"id":"aifc","expected":"aifc"},
+  {"id":"audioop","expected":"audioop"},
+  {"id":"cgitb","expected":"cgitb"},
+  {"id":"chunk","expected":"chunk"},
+  {"id":"crypt","expected":"crypt"},
+  {"id":"imghdr","expected":"imghdr"},
+  {"id":"mailcap","expected":"mailcap"},
+  {"id":"msilib","expected":"msilib"},
+  {"id":"nis","expected":"nis"},
+  {"id":"nntplib","expected":"nntplib"},
+  {"id":"ossaudiodev","expected":"ossaudiodev"},
+  {"id":"pipes","expected":"pipes"},
+  {"id":"sndhdr","expected":"sndhdr"},
+  {"id":"spwd","expected":"spwd"},
+  {"id":"sunau","expected":"sunau"},
+  {"id":"uu","expected":"uu"},
+  {"id":"xdrlib","expected":"xdrlib"}
+]
